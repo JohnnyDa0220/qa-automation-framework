@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+playwright-python/allure-results/
+playwright-python/screenshots/
+playwright-python/videos/
+
+.idea/
+.vscode/
