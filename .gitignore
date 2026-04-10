@@ -2,9 +2,9 @@
 __pycache__/
 *.pyc
 
-playwright-python/allure-results/
-playwright-python/screenshots/
-playwright-python/videos/
+allure-results/
+screenshots/
+videos/
 
 .idea/
 .vscode/
